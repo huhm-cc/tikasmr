@@ -116,12 +116,24 @@ const LOOK = {
 const BEND = { glass: .62, cglass: .5, liquid: .42, frost: .34, ice: .4, jelly: .38, sugar: .3 }
 const THICK = { glass: .22, cglass: .12, liquid: .25, frost: .2, ice: .3, jelly: .3, gel: .3, sugar: .12 }
 
+// Refraction only sees solid things, so where see-through parts sit inside each other one stays refractive (the liquid),
+// what floats in it turns solid, and the vessel around it becomes a thin blended shell drawn last.
+const SHELL = { 'asmr-056': 'glass', 'asmr-057': 'glass', 'asmr-058': 'cglass', 'asmr-062': 'cglass', 'asmr-064': 'cglass', 'asmr-065': 'jelly', 'asmr-085': 'glass', 'asmr-088': 'glass' }, DEEP = ['liquid', 'glass', 'cglass', 'ice', 'sugar', 'jelly', 'gel']
+export function layers(id, root) {
+  const by = {}; root.traverse(o => { if (o.isMesh && o.material.transmission > 0) (by[o.material.userData.k] ||= []).push(o) })
+  if (by.glass || by.cglass || by.liquid || by.sugar || by.ice || by.jelly) root.traverse(o => { if (o.isMesh) o.material.userData.lit = true }) // the bake treats glass as solid, so what is inside came out too dark
+  if (Object.keys(by).length < 2 || id === 'asmr-042') return
+  const top = DEEP.find(k => by[k] && k !== SHELL[id])
+  for (const [k, l] of Object.entries(by)) for (const o of l) { if (k === SHELL[id]) { o.material.userData.layer = 'shell'; o.renderOrder = 2 } else if (k !== top) o.material.userData.layer = 'solid' }
+}
+
 export function dress(m, { deform = true, chunks = null, bristle = false } = {}) {
-  const k = m.userData.k || 'matte', [tex, tile, str, glow] = LOOK[k] || LOOK.matte
+  const k = m.userData.k || 'matte', [tex, tile, str, glow] = LOOK[k] || LOOK.matte, layer = m.userData.layer || ''
+  if (layer) { m.transmission = 0; if (layer === 'shell') { m.transparent = true; m.depthWrite = false; m.roughness = .05 } }
   if (m.transmission > 0) { m.thickness = THICK[k] || .2; m.attenuationColor = new THREE.Color(1, 1, 1); if (k === 'glass') { m.ior = 1.46; m.envMapIntensity = 1.25 } }
   if (k === 'gel') m.transmission = Math.min(m.transmission, .35)
   if (k === 'emit') { m.emissiveIntensity = .9 }
-  m.side = m.transmission > 0 ? THREE.FrontSide : THREE.DoubleSide
+  m.side = m.transmission > 0 || layer === 'shell' ? THREE.FrontSide : THREE.DoubleSide
   if (k === 'ink') { m.clearcoat = .3; m.envMapIntensity = .4 }
   if (m.metalness > .5) m.envMapIntensity = 1.55
   const u = { uTex: { value: tex ? micro(tex) : null }, uTile: { value: tile }, uStr: { value: str }, uGlow: { value: glow } }
@@ -168,8 +180,19 @@ ${BEND[k] && m.transmission > 0 ? `
   totalDiffuse=mix(totalDiffuse,pow(room,vec3(1.5))*1.2*mix(c,c*c,rim*.7),w);
   totalDiffuse+=min(pow(back,vec3(2.2)),vec3(3.))*c*${k === 'frost' ? '.05' : '.16'}*(1.-w); }
 #endif` : ''}`)
+      .replace('#include <opaque_fragment>', `${layer === 'shell' ? `
+#ifdef ENVMAP_TYPE_PMREM
+{ vec3 vd=normalize(vViewPosition), rd=normalize((vec4(refract(-vd,normal,.68),0.)*viewMatrix).xyz), c=diffuseColor.rgb;
+  float rim=pow(1.-clamp(dot(vd,normal),0.,1.),2.2), hi=max(c.r,max(c.g,c.b)), sat=1.-min(c.r,min(c.g,c.b))/max(hi,.01);
+  float a=clamp(.05+.6*sat+.55*rim,0.,.92), sp=clamp(max(totalSpecular.r,max(totalSpecular.g,totalSpecular.b)),0.,1.), al=clamp(a+sp*(1.-a),.001,1.);
+  vec3 room=pow(textureLod(envMap,envMapRotation*rd,1.).rgb*envMapIntensity,vec3(1.4));
+  outgoingLight=(mix(c,room*c,.55+.35*rim)*a+totalSpecular)/al; diffuseColor.a=al; }
+#endif` : ''}
+if(any(isnan(outgoingLight))||any(isinf(outgoingLight))) outgoingLight=diffuseColor.rgb; // some GPUs lose a pixel here and it spreads as a black patch
+outgoingLight=clamp(outgoingLight,0.,60.);
+#include <opaque_fragment>`)
       .replace('#include <aomap_fragment>', `
-float ao=mix(1.,vAo,.9);
+float ao=mix(${m.userData.lit ? '.66' : '.1'},1.,vAo);
 reflectedLight.indirectDiffuse*=ao; reflectedLight.directDiffuse*=mix(1.,ao,.5);
 reflectedLight.indirectSpecular*=mix(ao*ao,1.,.25); reflectedLight.directSpecular*=ao;
 #ifdef USE_SHEEN
@@ -179,6 +202,6 @@ sheenSpecularIndirect*=ao;
   float back=pow(clamp(dot(normalize(vViewPosition),-normalize(L+normal*.35)),0.,1.),3.);
   vec3 warm=pow(diffuseColor.rgb,vec3(.82,1.02,1.06)); reflectedLight.directDiffuse+=warm*uGlow*(wrap*.85+back*.35)*mix(.45,1.,vAo); }`)
   }
-  m.customProgramCacheKey = () => [k, tex, deform, !!chunks, bristle].join()
+  m.customProgramCacheKey = () => [k, tex, deform, !!chunks, bristle, layer, !!m.userData.lit].join()
   return m
 }

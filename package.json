@@ -1,7 +1,7 @@
 {
   "name": "tikasmr",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -15,5 +15,7 @@
   "devDependencies": {
     "vite": "8.4.6"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

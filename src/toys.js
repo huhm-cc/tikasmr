@@ -1,6 +1,6 @@
 // How each kind of object behaves under a finger. Sounds are triggered by what actually happens in the motion.
 import * as THREE from 'three'
-import { dress, field, TOUCHES, softCPU } from './shader.js'
+import { dress, layers, field, TOUCHES, softCPU } from './shader.js'
 import { Chain, MID } from './chain.js'
 import { Voice } from './audio.js'
 
@@ -15,9 +15,9 @@ class Toy {
     this.it = it; this.voice = new Voice(it); this.group = new THREE.Group(); this.targets = []; this.presses = new Map(); this.tails = []; this.meshes = []
     this.size = V(it.box[1][0] - it.box[0][0], it.box[1][2] - it.box[0][2], it.box[1][1] - it.box[0][1])
     this.reach = Math.min(.46, Math.max(.2, Math.min(this.size.x, this.size.y, this.size.z) * .4)); this.deep = Math.min(.46, Math.min(this.size.x, this.size.y, this.size.z) * .42)
-    if (gltf) { gltf.updateMatrixWorld(true); this.build(gltf) }
+    if (gltf) { gltf.updateMatrixWorld(true); layers(it.id, gltf); this.build(gltf) }
   }
-  gloss(env) { const s = new Set(); this.group.traverse(o => o.material?.userData && s.add(o.material)); for (const m of s) if (m.metalness > .5 || m.transmission > .5) { m.envMap = env; m.envMapIntensity = m.metalness > .5 ? 1.35 : 1.15; m.needsUpdate = true } }
+  gloss(env) { const s = new Set(); this.group.traverse(o => o.material?.userData && s.add(o.material)); for (const m of s) if (m.metalness > .5 || m.transmission > .5 || m.userData.layer === 'shell') { m.envMap = env; m.envMapIntensity = m.metalness > .5 ? 1.35 : 1.15; m.needsUpdate = true } }
   pan(p) { return Math.max(-1, Math.min(1, p.x * .75 * (this.flip || 1))) }
   cast(r, list = this.targets) { ray.ray.copy(r); ray.near = 0; ray.far = 60; const h = ray.intersectObjects(list, false)[0]; if (!h) return null; const n = h.face ? h.face.normal.clone().transformDirection(h.object.matrixWorld) : r.direction.clone().negate(); if (n.dot(r.direction) > 0) n.negate(); return { p: h.point, n, o: h.object, i: h.instanceId } }
   pick(r) { return this.cast(r) }
