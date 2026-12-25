@@ -3,21 +3,28 @@ import { voiceFor } from './voices.js'
 
 let ctx, master, dry, wet, out, analyser, fade
 const loops = {}
+function wire() {
+  const old = master; if (old) old.disconnect()
+  master = ctx.createGain(); master.gain.value = audio.volume ** 2 * 1.15; fade = ctx.createGain()
+  const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 3; comp.attack.value = .004; comp.release.value = .18
+  const shelf = ctx.createBiquadFilter(); shelf.type = 'highshelf'; shelf.frequency.value = 7500; shelf.gain.value = -3
+  const warm = ctx.createBiquadFilter(); warm.type = 'lowshelf'; warm.frequency.value = 190; warm.gain.value = 3
+  dry = ctx.createGain(); wet = ctx.createGain(); wet.gain.value = .16; out = ctx.createGain()
+  const rev = ctx.createConvolver(), n = ctx.sampleRate * .7 | 0, ir = ctx.createBuffer(2, n, ctx.sampleRate)
+  for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); let lp = 0; for (let i = 0; i < n; i++) { const u = i / n; lp += (.5 - .42 * u) * ((Math.random() * 2 - 1) - lp); d[i] = lp * Math.exp(-7 * u) * Math.min(1, i / 300) } }
+  rev.buffer = ir; dry.connect(out); dry.connect(rev); rev.connect(wet); wet.connect(out)
+  out.connect(warm); warm.connect(shelf); shelf.connect(comp); comp.connect(fade); fade.connect(master); master.connect(ctx.destination)
+  analyser = audio.analyser = ctx.createAnalyser(); analyser.fftSize = 1024; comp.connect(analyser)
+  audio.epoch++
+}
 export const audio = {
-  volume: .85, get ready() { return !!ctx && ctx.state === 'running' }, get ctx() { return ctx }, analyser: null, last: 0,
+  volume: .85, get ready() { return !!ctx && ctx.state === 'running' }, get ctx() { return ctx }, analyser: null, last: 0, epoch: 0,
+  // a filter fed a non-number stays broken for good, so rebuild the chain if that ever happens
+  heal(x) { if (Number.isFinite(x)) return false; const k = bed?.kind; wire(); bed = null; if (k) setBed(k); return true },
   unlock() {
     if (!ctx) {
       ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'interactive' }); try { navigator.audioSession.type = 'playback' } catch { /* only Safari has it: play even when the ring switch is off */ }
-      master = ctx.createGain(); master.gain.value = this.volume; fade = ctx.createGain()
-      const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 3; comp.attack.value = .004; comp.release.value = .18
-      const shelf = ctx.createBiquadFilter(); shelf.type = 'highshelf'; shelf.frequency.value = 7500; shelf.gain.value = -3
-      const warm = ctx.createBiquadFilter(); warm.type = 'lowshelf'; warm.frequency.value = 190; warm.gain.value = 3
-      dry = ctx.createGain(); wet = ctx.createGain(); wet.gain.value = .16; out = ctx.createGain()
-      const rev = ctx.createConvolver(), n = ctx.sampleRate * .7 | 0, ir = ctx.createBuffer(2, n, ctx.sampleRate)
-      for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); let lp = 0; for (let i = 0; i < n; i++) { const u = i / n; lp += (.5 - .42 * u) * ((Math.random() * 2 - 1) - lp); d[i] = lp * Math.exp(-7 * u) * Math.min(1, i / 300) } }
-      rev.buffer = ir; dry.connect(out); dry.connect(rev); rev.connect(wet); wet.connect(out)
-      out.connect(warm); warm.connect(shelf); shelf.connect(comp); comp.connect(fade); fade.connect(master); master.connect(ctx.destination)
-      analyser = this.analyser = ctx.createAnalyser(); analyser.fftSize = 1024; comp.connect(analyser)
+      wire()
     }
     if (ctx.state !== 'running') ctx.resume()
     return ctx
@@ -44,6 +51,7 @@ export class Voice {
   }
   warm(names) { if (ctx) for (const n of names) if (this.v[n] && typeof this.v[n] === 'object' && this.v[n].l) this.buf(n, this.v[n]) }
   hit(name, { g = 1, pan = 0, rate = 1, semi = null } = {}) {
+    if (!Number.isFinite(g)) g = .6; if (!Number.isFinite(pan)) pan = 0
     if (!ctx || ctx.state !== 'running') return
     let spec = this.v[name]; if (!spec) return; let key = name
     if (typeof spec === 'function') { key = '#' + semi; spec = spec(semi || 0) }
@@ -54,7 +62,8 @@ export class Voice {
   // continuous sound whose level follows a 0..1 speed
   flow(name, level, pan = 0) {
     if (!ctx || ctx.state !== 'running') return
-    const spec = this.v[name]; if (!Array.isArray(spec)) return
+    const spec = this.v[name]; if (!Array.isArray(spec)) return; if (!Number.isFinite(level)) level = 0; if (!Number.isFinite(pan)) pan = 0
+    if (this.epoch !== audio.epoch) { this.epoch = audio.epoch; this.cont = {}; this.bowl = null }
     let c = this.cont[name]
     if (!c) {
       if (level < .01) return

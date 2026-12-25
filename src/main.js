@@ -119,7 +119,7 @@ mq.addEventListener('change', theme)
 const wc = $('#wave'), wx = wc.getContext('2d'); let waveColor = '#17181a', flat = false, buf
 function drawWave(now) {
   const w = wc.clientWidth, h = wc.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (wc.width !== w * d | 0) { wc.width = w * d | 0; wc.height = h * d | 0; flat = false }
-  const a = audio.analyser; let peak = 0; if (a) { buf ||= new Float32Array(a.fftSize); a.getFloatTimeDomainData(buf); for (let i = 0; i < buf.length; i += 4) peak = Math.max(peak, Math.abs(buf[i])) }
+  const a = audio.analyser; let peak = 0; if (a) { buf ||= new Float32Array(a.fftSize); a.getFloatTimeDomainData(buf); if (audio.heal(buf[0] + buf[buf.length - 1])) { buf = null; return } for (let i = 0; i < buf.length; i += 4) peak = Math.max(peak, Math.abs(buf[i])) }
   if (peak < .0015 && flat) return; flat = peak < .0015; wx.setTransform(d, 0, 0, d, 0, 0); wx.clearRect(0, 0, w, h); wx.strokeStyle = waveColor; wx.lineWidth = 1; wx.globalAlpha = .14 + Math.min(.6, peak * 2.4); wx.beginPath(); const m = h / 2 + .5
   if (flat) { wx.moveTo(0, m); wx.lineTo(w, m) } else { const n = 512; let s = 0; while (s < 400 && !(buf[s] <= 0 && buf[s + 1] > 0)) s++; for (let i = 0; i <= n; i++) { const u = i / n, e = Math.sin(Math.PI * u) ** 1.5, y = m - Math.max(-1, Math.min(1, buf[Math.min(buf.length - 1, s + i)] * 1.9)) * e * (h / 2 - 2); i ? wx.lineTo(u * w, y) : wx.moveTo(0, y) } } wx.stroke()
 }

@@ -5,11 +5,12 @@ const pick = (r, v) => Array.isArray(v) ? v[0] * Math.pow(v[1] / v[0], r()) : v
 
 // two pole resonator sweep over noise
 function bandnoise(out, sr, r, t0, dur, f0, f1, q, amp, env) {
-  let a = 0, b = 0; const i0 = t0 * sr | 0, n = dur * sr | 0
+  // trapezoidal state variable filter: stays stable at any frequency and resonance
+  let z1 = 0, z2 = 0; const i0 = t0 * sr | 0, n = dur * sr | 0, k = 1 / q
   for (let i = 0; i < n && i0 + i < out.length; i++) {
-    const u = i / n, f = Math.min(f0 * Math.pow(f1 / f0, u), sr * .42), g = 2 * Math.sin(Math.PI * f / sr)
-    const x = r() * 2 - 1, h = x - a - b / q; b += Math.min(g, 1.4) * h; a += Math.min(g, 1.4) * b
-    out[i0 + i] += b * amp * env(u)
+    const u = i / n, f = Math.min(f0 * Math.pow(f1 / f0, u), sr * .45), g = Math.tan(Math.PI * f / sr), a1 = 1 / (1 + g * (g + k)), a2 = g * a1
+    const v3 = (r() * 2 - 1) - z2, v1 = a1 * z1 + a2 * v3, v2 = z2 + a2 * z1 + g * a2 * v3; z1 = 2 * v1 - z1; z2 = 2 * v2 - z2
+    out[i0 + i] += v1 * amp * env(u)
   }
 }
 const ENV = {
@@ -68,6 +69,7 @@ export function render(sr, seed, spec) {
     layers[name](b, sr, r, p); let m = 1e-9; for (let i = 0; i < b.length; i++) m = Math.max(m, Math.abs(b[i]))
     if (b !== out) for (let i = 0; i < b.length; i++) out[i] += b[i] / m * g; else for (let i = 0; i < b.length; i++) out[i] *= g / m
   }
+  for (let i = 0; i < out.length; i++) if (!Number.isFinite(out[i])) out[i] = 0 // one bad sample would silence the whole mixer
   // gentle top end, no clicks at the edges, even loudness
   let lp = 0, lp2 = 0, hp = 0, prev = 0, m = 1e-9; const c = 1 - Math.exp(-TAU * (spec.lp || 11000) / sr), h = Math.exp(-TAU * 45 / sr)
   for (let i = 0; i < out.length; i++) { lp += c * (out[i] - lp); lp2 += c * (lp - lp2); hp = h * (hp + lp2 - prev); prev = lp2; out[i] = hp * Math.min(1, i / 24, (out.length - i) / 400); m = Math.max(m, Math.abs(out[i])) }
