@@ -16,7 +16,8 @@ https://tikasmr.huhm.cc
 
 - `blender/` 在 Blender 裡用 Python 建模：造型、材質、烘焙環境光遮蔽、Cycles 縮圖、GLB 匯出
 - `tools/pack.mjs` 壓縮模型與縮圖，產生 `src/catalog.json`
-- `src/` 網站。Three.js 負責畫面，`synth.js` 和 `voices.js` 用 Web Audio 即時合成每件物品的聲音，沒有任何錄音檔
+- `src/` 網站。Three.js 負責畫面，`voices.js` 決定每件物品用哪些錄音、`audio.js` 負責播放
+- `tools/sounds.py` 把原始錄音切成一次次的動作，輸出成 `public/s/*.mp3`
 
 ## 開發
 
@@ -35,6 +36,15 @@ blender/run.sh "squish crispy frost glass asmr"
 ```
 
 重建後把 `package.json` 的版本號加一，瀏覽器才會抓新的模型。
+
+## 聲音來源
+
+所有聲音都是錄音檔，程式不產生聲音。逐檔來源列在 `tools/sound-sources.json`。
+
+- [OpenGameArt](https://opengameart.org) 的 CC0 錄音，經由 [zuujis-cc0](https://github.com/zuujis-cc0) 鏡像取得
+- [ESC-50](https://github.com/karolpiczak/ESC-50) 裡標示為 CC0 的 [Freesound](https://freesound.org) 片段
+- [Kenney](https://kenney.nl) 的 CC0 音效
+- 樂器：FluidR3 GM，經由 [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/us/)，剪輯並調整過音量
 
 ## 部署
 

@@ -1,0 +1,959 @@
+{
+ "cloth": [
+  "ken/rpg-audio/cloth1.mp3",
+  "ken/rpg-audio/cloth2.mp3",
+  "ken/rpg-audio/cloth3.mp3",
+  "ken/rpg-audio/cloth4.mp3",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_01.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_02.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_03.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_04.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_05.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_06.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Cloth/Cloth_07.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/cloth-pouch-shake-01.wav"
+ ],
+ "towel": [
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-01.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-02.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-03.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-04.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-05.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-06.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-07.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-08.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-09.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-10.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-11.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-12.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-13.flac",
+  "oga/opengameart-sound-effect-12/40-wet-towel-clubpoundhitattack-sounds/wet_towel_on_body/wet_towel_on_body/wet_towel_on_body-14.flac"
+ ],
+ "towelflop": [
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-01.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-02.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-03.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-04.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-05.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-06.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-07.flac",
+  "oga/opengameart-sound-effect-12/12-wet-towel-hittingfallingpunching-floor-sounds/wet_towel_on_floor/wet_towel_on_floor/wet_towel_on_floor-08.flac"
+ ],
+ "squeeze": [
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/quiver-leather-squeeze-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/quiver-leather-squeeze-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/sheath-squeeze-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-06.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-07.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-08.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-09.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-10.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-11.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-12.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-13.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-14.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-15.wav"
+ ],
+ "softhit": [
+  "ken/impact-sounds/impactSoft_heavy_000.mp3",
+  "ken/impact-sounds/impactSoft_heavy_001.mp3",
+  "ken/impact-sounds/impactSoft_heavy_002.mp3",
+  "ken/impact-sounds/impactSoft_heavy_003.mp3",
+  "ken/impact-sounds/impactSoft_heavy_004.mp3",
+  "ken/impact-sounds/impactSoft_medium_000.mp3",
+  "ken/impact-sounds/impactSoft_medium_001.mp3",
+  "ken/impact-sounds/impactSoft_medium_002.mp3",
+  "ken/impact-sounds/impactSoft_medium_003.mp3",
+  "ken/impact-sounds/impactSoft_medium_004.mp3"
+ ],
+ "squish": [
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat01.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat02.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat03.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat04.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat05.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat06.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat07.mp3.flac",
+  "oga/opengameart-sound-effect-12/8-wet-squish-slurp-impacts/independent_nu_ljudbank-wet_squish_slurp_impacts/impsplat/impactsplat08.mp3.flac",
+  "oga/opengameart-sound-effect-3/squish-sounds-effects/squish_01_0.mp3"
+ ],
+ "meat": [
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_001.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_002.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_003.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_004.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_005.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_006.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_007.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_008.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_008_clean.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_009.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_010.ogg"
+ ],
+ "slime": [
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.1.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.10.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.2.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.3.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.4.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.5.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.6.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.7.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.8.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.9.ogg"
+ ],
+ "mud": [
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_01.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_02.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_03.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_04.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_05.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_06.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_07.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_08.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_09.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_10.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_11.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_12.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_13.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_14.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_15.ogg",
+  "oga/opengameart-sound-effect-10/25-cc0-mud-sfx/25-CC0-mud-sfx/mud_16.ogg"
+ ],
+ "bubble": [
+  "esc/water_drops-1.wav",
+  "esc/water_drops-2.wav",
+  "esc/water_drops-3.wav",
+  "esc/water_drops-4.wav",
+  "esc/water_drops-5.wav",
+  "esc/water_drops-6.wav",
+  "esc/water_drops-7.wav",
+  "esc/water_drops-8.wav",
+  "oga/opengameart-sound-effect-10/40-cc0-water-splash-slime-sfx/water-splash-slime-sfx/bubble_01.ogg",
+  "oga/opengameart-sound-effect-10/40-cc0-water-splash-slime-sfx/water-splash-slime-sfx/bubble_02.ogg",
+  "oga/opengameart-sound-effect-10/40-cc0-water-splash-slime-sfx/water-splash-slime-sfx/bubble_03.ogg",
+  "oga/opengameart-sound-effect-9/bubble-sound-effects/bubbles-single1.wav"
+ ],
+ "snow": [
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-01.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-02.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-03.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-04.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-05.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-06.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-07.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-08.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-09.flac"
+ ],
+ "snowdry": [
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-01.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-02.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-03.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-04.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-05.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-06.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-07.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-08.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-09.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-10.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-11.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-12.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-13.flac",
+  "oga/opengameart-sound-effect-12/41-snow-shoe-steps/corsica_s-snow_shoes/Corsica_S-Snow_Shoes/Corsica_S-Snow_Shoes-14.flac"
+ ],
+ "papertowel": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/crunchingpapertowels01.wav"
+ ],
+ "crunch": [
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Crunch_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Crunch_02.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Crunch_03.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Crunch_04.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Crunch_05.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Paper_Crunch_01.wav",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.1.ogg",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.2.ogg",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.3.ogg",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.4.ogg",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.5.ogg",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.6.ogg",
+  "oga/opengameart-sound-effect-9/7-eating-crunches/crunch_-_tito/crunch.7.ogg"
+ ],
+ "apple": [
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/cut_pumpkin_01.ogg",
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/cut_pumpkin_02.ogg",
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/cut_pumpkin_03.ogg",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/apple-cut-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/apple-cut-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/apple-cut-03.wav",
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/kitchencuttingboard01.wav"
+ ],
+ "peel": [
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/peel_pumpkin_01.ogg",
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/peel_pumpkin_02.ogg",
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/peel_pumpkin_03.ogg",
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/peel_pumpkin_04.ogg",
+  "oga/opengameart-sound-effect-11/cut-peel-a-pumpkin/peel_pumpkin_05.ogg"
+ ],
+ "twig": [
+  "oga/opengameart-sound-effect-10/100-cc0-metal-and-wood-sfx/100-CC0-wood-metal-SFX/wood_cracking_01.ogg",
+  "oga/opengameart-sound-effect-10/100-cc0-metal-and-wood-sfx/100-CC0-wood-metal-SFX/wood_cracking_02.ogg",
+  "oga/opengameart-sound-effect-10/100-cc0-metal-and-wood-sfx/100-CC0-wood-metal-SFX/wood_cracking_03.ogg",
+  "oga/opengameart-sound-effect-10/100-cc0-metal-and-wood-sfx/100-CC0-wood-metal-SFX/wood_cracking_04.ogg",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/wood-twigs-break-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/wood-twigs-break-02.wav",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack01.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack02.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack03.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack04.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack05.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack06.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack07.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack08.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack09.mp3.flac",
+  "oga/opengameart-sound-effect-12/35-wooden-crackshitsdestructions/independent_nu_ljudbank-wood_crack_hit_destruction/wood_impact/crack10.mp3.flac"
+ ],
+ "rock": [
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_breaking_01.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_breaking_02.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_breaking_03.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_01.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_02.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_03.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_04.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_05.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_06.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_07.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_08.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_rock_falling_09.ogg"
+ ],
+ "gravel": [
+  "ken/impact-sounds/footstep_concrete_000.mp3",
+  "ken/impact-sounds/footstep_concrete_001.mp3",
+  "ken/impact-sounds/footstep_concrete_002.mp3",
+  "ken/impact-sounds/footstep_concrete_003.mp3",
+  "ken/impact-sounds/footstep_concrete_004.mp3",
+  "ken/impact-sounds/footstep_grass_000.mp3",
+  "ken/impact-sounds/footstep_grass_001.mp3",
+  "ken/impact-sounds/footstep_grass_002.mp3",
+  "ken/impact-sounds/footstep_grass_003.mp3",
+  "ken/impact-sounds/footstep_grass_004.mp3"
+ ],
+ "shard": [
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_breaking_01.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_breaking_02.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_breaking_03.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_breaking_04.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_breaking_05.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_breaking_06.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_falling_01.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_falling_02.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_falling_03.ogg",
+  "oga/opengameart-sound-effect-10/75-cc0-breaking-falling-hit-sfx/sfx_breaking_and_falling/bfh1_glass_falling_04.ogg"
+ ],
+ "chipbag": [
+  "oga/opengameart-sound-effect/chips-bag-sounds/digging1_0.wav",
+  "oga/opengameart-sound-effect/chips-bag-sounds/digging2_0.wav",
+  "oga/opengameart-sound-effect/chips-bag-sounds/grabbing1_0.wav",
+  "oga/opengameart-sound-effect/chips-bag-sounds/grabbing2_0.wav",
+  "oga/opengameart-sound-effect/chips-bag-sounds/grabbing3_0.wav",
+  "oga/opengameart-sound-effect/chips-bag-sounds/opening_0.wav"
+ ],
+ "plasticbag": [
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_01.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_02.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_03.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_04.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_05.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_06.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_07.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_08.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_09.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_10.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_11.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Plastic/Plastic_12.wav"
+ ],
+ "crumple": [
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Paper_Crunch_01.wav",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_crushed_-_1.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_crushed_-_2.mp3"
+ ],
+ "paper": [
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/cover-paper-tear-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/cover-paper-tear-02.wav",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_1.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_2.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_3.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_4.mp3"
+ ],
+ "page": [
+  "ken/rpg-audio/bookFlip1.mp3",
+  "ken/rpg-audio/bookFlip2.mp3",
+  "ken/rpg-audio/bookFlip3.mp3",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip10.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip11.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip12.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip13.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip4.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip5.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip6.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip7.wav",
+  "oga/opengameart-sound-effect-10/book-flip-sounds/BookFlip_SFX/BookFlip8.wav"
+ ],
+ "brick": [
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 01.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 02.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 04.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 05.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 06.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 07.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 08.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 09.wav",
+  "oga/opengameart-sound-effect-11/lego-bricks/bricks_3/bricks/Brick 10.wav"
+ ],
+ "stationery": [
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_01.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_02.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_03.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_04.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_05.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_06.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_07.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_08.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_10.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_11.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_16.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_22.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_23.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_24.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_25.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Paper & Stationery/Stationery_26.wav"
+ ],
+ "glasstap": [
+  "ken/impact-sounds/impactGlass_light_000.mp3",
+  "ken/impact-sounds/impactGlass_light_001.mp3",
+  "ken/impact-sounds/impactGlass_light_002.mp3",
+  "ken/impact-sounds/impactGlass_light_003.mp3",
+  "ken/impact-sounds/impactGlass_light_004.mp3",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Spoon_On_Glass_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Spoon_On_Glass_02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-small-drop-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-small-drop-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-small-drop-03.wav",
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/clangingglass01.wav"
+ ],
+ "vial": [
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-square-empty-close-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-square-empty-close-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-square-empty-close-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-square-empty-close-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-square-empty-close-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vials-glass-rattle-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vials-glass-rattle-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vials-glass-rattle-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vials-glass-rattle-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vials-glass-rattle-05.wav"
+ ],
+ "cup": [
+  "ken/impact-sounds/impactPlate_light_000.mp3",
+  "ken/impact-sounds/impactPlate_light_001.mp3",
+  "ken/impact-sounds/impactPlate_light_002.mp3",
+  "ken/impact-sounds/impactPlate_light_003.mp3",
+  "ken/impact-sounds/impactPlate_light_004.mp3",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Spoon_On_Cup_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Spoon_On_Cup_02.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Spoon_On_Cup_03.wav",
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/forkonplate01.wav"
+ ],
+ "ceramic": [
+  "ken/freesound/porcelain-1.mp3",
+  "ken/freesound/porcelain-2.mp3",
+  "ken/freesound/porcelain-3.mp3",
+  "ken/freesound/porcelain-4.mp3",
+  "ken/freesound/porcelain-5.mp3",
+  "ken/impact-sounds/impactPlate_light_000.mp3",
+  "ken/impact-sounds/impactPlate_light_001.mp3",
+  "ken/impact-sounds/impactPlate_light_002.mp3",
+  "ken/impact-sounds/impactPlate_light_003.mp3",
+  "ken/impact-sounds/impactPlate_light_004.mp3",
+  "ken/impact-sounds/impactPlate_medium_000.mp3",
+  "ken/impact-sounds/impactPlate_medium_001.mp3"
+ ],
+ "cork": [
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-clay-uncork-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-clay-uncork-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-clay-uncork-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-glass-uncork-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-glass-uncork-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-glass-uncork-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-glass-uncork-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-glass-uncork-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-uncork-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-uncork-02.wav"
+ ],
+ "corktwist": [
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-cork-twist-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-cork-twist-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-cork-twist-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-cork-twist-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/vial-glass-round-cork-twist-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/bottle-glass-cork-twist-01.wav"
+ ],
+ "pills": [
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-06.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-07.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-08.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-pills-shake-09.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/container-nuts-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/container-nuts-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/container-nuts-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/container-nuts-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/container-nuts-05.wav"
+ ],
+ "coffee": [
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-coffee-shake-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-coffee-shake-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-coffee-shake-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-coffee-shake-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-coffee-shake-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/bottle-coffee-shake-06.wav"
+ ],
+ "nuts": [
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-grain-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-grain-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-grain-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-grain-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-nuts-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-nuts-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-nuts-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-nuts-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-nuts-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-nuts-06.wav"
+ ],
+ "dice": [
+  "ken/casino-audio/dice-shake-1.mp3",
+  "ken/casino-audio/dice-shake-2.mp3",
+  "ken/casino-audio/dice-shake-3.mp3",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/dice-many-shake-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/dice-many-shake-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/dice-many-shake-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/dice-two-roll-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/dice-two-roll-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/dice-two-roll-03.wav"
+ ],
+ "marbles": [
+  "ken/casino-audio/chips-collide-1.mp3",
+  "ken/casino-audio/chips-collide-2.mp3",
+  "ken/casino-audio/chips-collide-3.mp3",
+  "ken/casino-audio/chips-collide-4.mp3",
+  "ken/casino-audio/chips-handle-1.mp3",
+  "ken/casino-audio/chips-handle-2.mp3",
+  "ken/casino-audio/chips-handle-3.mp3",
+  "ken/casino-audio/chips-handle-4.mp3",
+  "ken/casino-audio/chips-handle-5.mp3",
+  "ken/casino-audio/chips-handle-6.mp3"
+ ],
+ "woodtap": [
+  "ken/impact-sounds/impactWood_light_000.mp3",
+  "ken/impact-sounds/impactWood_light_001.mp3",
+  "ken/impact-sounds/impactWood_light_002.mp3",
+  "ken/impact-sounds/impactWood_light_003.mp3",
+  "ken/impact-sounds/impactWood_light_004.mp3",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Something_On_Wood_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Something_On_Wood_02.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Something_On_Wood_03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-wood-spoon-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-wood-spoon-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-wood-spoon-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-wood-spoon-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-wood-spoon-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/wood-bowl-drop-wood-spoon-06.wav"
+ ],
+ "keys_mech": [
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-001.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-002.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-003.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-004.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-005.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-006.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-007.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-008.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-009.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-010.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-011.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-012.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-013.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-014.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-015.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-016.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-017.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-018.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-019.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-020.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-021.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-022.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-023.wav",
+  "oga/opengameart-sound-effect-9/keyboard-soundpack-1-typing-and-single-keystrokes/unicae_games_keyboard_soundpack_1_0/Single Keys/keypress-024.wav"
+ ],
+ "click": [
+  "esc/mouse_click-1.wav",
+  "esc/mouse_click-2.wav",
+  "esc/mouse_click-3.wav",
+  "esc/mouse_click-4.wav",
+  "esc/mouse_click-5.wav",
+  "esc/mouse_click-6.wav",
+  "esc/mouse_click-7.wav",
+  "esc/mouse_click-8.wav",
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/mouseclicking01.wav",
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/mouseclicking02.wav"
+ ],
+ "button": [
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic01.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic03.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic04.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic05.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic06.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic08.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/Clic09.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/button01.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/button02.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/button03.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/button04.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/button05.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/button06.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/clic02.mp3.flac",
+  "oga/opengameart-sound-effect-12/16-button-clicks/independent_nu_ljudbank-buttons_and_clicks/buttons_and_clicks/clic10.mp3.flac",
+  "oga/opengameart-sound-effect-9/10-clicks-and-switches/10_clicks_and_switches/10 Clicks and Switches/click.1.ogg",
+  "oga/opengameart-sound-effect-9/10-clicks-and-switches/10_clicks_and_switches/10 Clicks and Switches/click.10.ogg",
+  "oga/opengameart-sound-effect-9/10-clicks-and-switches/10_clicks_and_switches/10 Clicks and Switches/click.2.ogg"
+ ],
+ "mech": [
+  "oga/opengameart-sound-effect-12/7-mechanical-clicks-and-buzzes/mechanical/mechanical/mechanical_button-01.flac",
+  "oga/opengameart-sound-effect-12/7-mechanical-clicks-and-buzzes/mechanical/mechanical/mechanical_clicks-01.flac",
+  "oga/opengameart-sound-effect-12/7-mechanical-clicks-and-buzzes/mechanical/mechanical/mechanical_clicks-02.flac",
+  "oga/opengameart-sound-effect-12/7-mechanical-clicks-and-buzzes/mechanical/mechanical/mechanical_clicks-03.flac",
+  "oga/opengameart-sound-effect-12/7-mechanical-clicks-and-buzzes/mechanical/mechanical/mechanical_clicks-04.flac",
+  "oga/opengameart-sound-effect-12/7-mechanical-clicks-and-buzzes/mechanical/mechanical/mechanical_clicks-05.flac",
+  "oga/opengameart-sound-effect-9/mechanical-sounds/lightclunk1.wav",
+  "oga/opengameart-sound-effect-9/mechanical-sounds/lightclunk2.wav",
+  "oga/opengameart-sound-effect-9/mechanical-sounds/squeakyclick1.wav",
+  "oga/opengameart-sound-effect-9/mechanical-sounds/squeakyclick2.wav"
+ ],
+ "typewriter": [
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter1.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter2.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter3.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter4.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter5.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter6.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter7.wav",
+  "oga/opengameart-sound-effect-3/typewriter-sounds/typewriter8.wav"
+ ],
+ "ratchet": [
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - ratchet1.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - ratchet2.wav"
+ ],
+ "pop": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/poppingbubbles01.wav"
+ ],
+ "poppit": [
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Pop_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Pop_02.wav",
+  "oga/opengameart-sound-effect-11/3-pop-sounds/3pops/3pops/3pops.ogg",
+  "oga/opengameart-sound-effect-11/3-pop-sounds/3pops/3pops/pop1.ogg",
+  "oga/opengameart-sound-effect-11/3-pop-sounds/3pops/3pops/pop2.ogg",
+  "oga/opengameart-sound-effect-11/3-pop-sounds/3pops/3pops/pop3.ogg"
+ ],
+ "camera": [
+  "ken/opengameart/camera-1.mp3",
+  "ken/opengameart/camera-2.mp3",
+  "ken/opengameart/camera-3.mp3",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Camera/Camera_01.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Camera/Camera_02.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Camera/Camera_03.wav"
+ ],
+ "spray": [
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Misc/Nasal_Spray.wav",
+  "oga/opengameart-sound-effect-10/sound-effects-pack/Owlish Media Sound Effects/Water/spray-bottle.wav"
+ ],
+ "zip": [
+  "oga/opengameart-sound-effect-10/sound-effects-pack/Owlish Media Sound Effects/Cloth, Rustle/212180__owlstorm__bag-zipper.wav"
+ ],
+ "velcro": [
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Velcro/Velcro_01.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Velcro/Velcro_02.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Velcro/Velcro_03.wav"
+ ],
+ "snip": [
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Scissors_Snip_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Scissors_Snip_02.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Scissors_Snip_03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/scissors-close-01.wav",
+  "oga/opengameart-sound-effect-3/various-scissors/hair_scissors_01.mp3",
+  "oga/opengameart-sound-effect-3/various-scissors/hair_scissors_02.mp3",
+  "oga/opengameart-sound-effect-3/various-scissors/hair_scissors_03.mp3"
+ ],
+ "cards": [
+  "ken/casino-audio/card-place-1.mp3",
+  "ken/casino-audio/card-place-2.mp3",
+  "ken/casino-audio/card-place-3.mp3",
+  "ken/casino-audio/card-place-4.mp3",
+  "ken/casino-audio/card-shove-1.mp3",
+  "ken/casino-audio/card-shove-2.mp3",
+  "ken/casino-audio/card-shove-3.mp3",
+  "ken/casino-audio/card-shove-4.mp3",
+  "ken/casino-audio/card-slide-1.mp3",
+  "ken/casino-audio/card-slide-2.mp3",
+  "ken/casino-audio/card-slide-3.mp3",
+  "ken/casino-audio/card-slide-4.mp3",
+  "ken/casino-audio/card-slide-5.mp3",
+  "ken/casino-audio/card-slide-6.mp3"
+ ],
+ "riffle": [
+  "ken/casino-audio/card-fan-1.mp3",
+  "ken/casino-audio/card-fan-2.mp3",
+  "ken/casino-audio/card-shuffle.mp3",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Cards_Riffle_Shuffle_01.wav"
+ ],
+ "pencil": [
+  "ken/opengameart/pencil-1.mp3",
+  "oga/opengameart-sound-effect-9/pencil-sounds/pencil/flac/pencil_write.flac"
+ ],
+ "match": [
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Cigarette_Lighter_01.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Cigarette_Lighter_02.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Cigarette_Lighter_03.wav",
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Cigarette_Lighter_04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/lighter-light-01.wav"
+ ],
+ "fizz": [
+  "esc/can_opening-1.wav",
+  "esc/can_opening-2.wav",
+  "esc/can_opening-3.wav",
+  "esc/can_opening-4.wav",
+  "esc/can_opening-5.wav",
+  "esc/can_opening-6.wav"
+ ],
+ "icecup": [
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/shaking_cup_long.wav",
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/shaking_cup_short.wav",
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/stiring_cup_long.wav",
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/stiring_cup_short.wav"
+ ],
+ "jingle": [
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - jingle.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - jingle2.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - jingle3.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - jingle4.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - jingle5.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-06.wav",
+  "oga/opengameart-sound-effect-11/fantasy-accessory-sfx-library/accessory/sfx/coins-shake-07.wav"
+ ],
+ "bell": [
+  "ken/opengameart/ding-1.mp3",
+  "ken/opengameart/ding-2.mp3",
+  "ken/opengameart/ding-3.mp3",
+  "ken/opengameart/ding-4.mp3",
+  "oga/opengameart-sound-effect-11/bell-dingschimes/bell_ding1.wav",
+  "oga/opengameart-sound-effect-11/bell-dingschimes/bell_ding2.wav"
+ ],
+ "gong": [
+  "oga/opengameart-sound-effect-10/100-cc0-sfx/100-CC0-SFX_0/gong_01.ogg",
+  "oga/opengameart-sound-effect-10/100-cc0-sfx/100-CC0-SFX_0/gong_02.ogg"
+ ],
+ "steel": [
+  "ken/impact-sounds/impactBell_heavy_000.mp3",
+  "ken/impact-sounds/impactBell_heavy_001.mp3",
+  "ken/impact-sounds/impactBell_heavy_002.mp3",
+  "ken/impact-sounds/impactBell_heavy_003.mp3",
+  "ken/impact-sounds/impactBell_heavy_004.mp3",
+  "ken/impact-sounds/impactMetal_light_000.mp3",
+  "ken/impact-sounds/impactMetal_light_001.mp3",
+  "ken/impact-sounds/impactMetal_light_002.mp3",
+  "ken/impact-sounds/impactMetal_light_003.mp3",
+  "ken/impact-sounds/impactMetal_light_004.mp3",
+  "ken/rpg-audio/metalClick.mp3"
+ ],
+ "tin": [
+  "ken/impact-sounds/impactTin_medium_000.mp3",
+  "ken/impact-sounds/impactTin_medium_001.mp3",
+  "ken/impact-sounds/impactTin_medium_002.mp3",
+  "ken/impact-sounds/impactTin_medium_003.mp3",
+  "ken/impact-sounds/impactTin_medium_004.mp3"
+ ],
+ "scissorsteel": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/sharpeningknives01.wav"
+ ],
+ "pages2": [
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/paper_rustling.wav"
+ ],
+ "creak": [
+  "ken/rpg-audio/creak1.mp3",
+  "ken/rpg-audio/creak2.mp3",
+  "ken/rpg-audio/creak3.mp3",
+  "oga/opengameart-sound-effect-10/100-cc0-metal-and-wood-sfx/100-CC0-wood-metal-SFX/wood_squeak_01.ogg",
+  "oga/opengameart-sound-effect-10/100-cc0-metal-and-wood-sfx/100-CC0-wood-metal-SFX/wood_squeak_02.ogg"
+ ],
+ "chimewood": [
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/chimes-wood-rattle.wav"
+ ],
+ "leather": [
+  "ken/rpg-audio/handleSmallLeather.mp3",
+  "ken/rpg-audio/handleSmallLeather2.mp3",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/boots-leather-jump-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/boots-leather-step-01.wav"
+ ],
+ "rustle": [
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle01.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle02.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle03.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle04.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle05.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle06.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle07.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle08.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle09.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle10.flac"
+ ],
+ "l_cloth": [
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle02.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle03.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle04.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle05.flac",
+  "oga/opengameart-sound-effect-12/20-rustles-dry-leaves/qubodup-rustle/rustle/rustle06.flac"
+ ],
+ "l_brush": [
+  "esc/brushing_teeth-1.wav",
+  "esc/brushing_teeth-2.wav",
+  "esc/brushing_teeth-3.wav",
+  "esc/brushing_teeth-4.wav",
+  "esc/brushing_teeth-5.wav",
+  "esc/brushing_teeth-6.wav"
+ ],
+ "l_towel": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/crunchingpapertowels01.wav"
+ ],
+ "l_chips": [
+  "oga/opengameart-sound-effect/chips-bag-sounds/digging1_0.wav",
+  "oga/opengameart-sound-effect/chips-bag-sounds/digging2_0.wav"
+ ],
+ "l_crumple": [
+  "oga/opengameart-sound-effect-10/58-random-sound-effects/Sound Effects/Paper_Crunch_01.wav",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_crushed_-_1.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_crushed_-_2.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/sounds_6/MP3/Paper Crushed - 1.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/sounds_6/MP3/Paper Crushed - 2.mp3"
+ ],
+ "l_paper": [
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/paper_rustling.wav",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_1.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_2.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_3.mp3",
+  "oga/opengameart-sound-effect-9/various-paper-sound-effects/paper_sound_-_4.mp3"
+ ],
+ "l_pencil": [
+  "oga/opengameart-sound-effect-9/pencil-sounds/pencil/flac/pencil_write.flac"
+ ],
+ "l_coffee": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/shakingcoffeegrounds01.wav"
+ ],
+ "l_wet": [
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_001.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_002.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_003.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_004.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_005.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_006.ogg",
+  "oga/opengameart-sound-effect/fresh-meat/fresh_meat_audio_0/Fresh Meat Audio/fresh_meat_007.ogg"
+ ],
+ "l_slime": [
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.2.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.3.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.4.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.5.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.6.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.7.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.8.ogg",
+  "oga/opengameart-sound-effect-9/10-slimewater-monsterwater/slime_-_starninjas/slime.9.ogg"
+ ],
+ "l_glass": [
+  "oga/opengameart-sound-effect-12/scorchers-foley-sounds/stiring_cup_long.wav"
+ ],
+ "l_comb": [
+  "oga/opengameart-sound-effect-10/sound-effects-pack/Owlish Media Sound Effects/Cloth, Rustle/212180__owlstorm__bag-zipper.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - ratchet1.wav",
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - ratchet2.wav"
+ ],
+ "l_scrape": [
+  "oga/opengameart-sound-effect-11/68-workshop-sounds/workshop/workshop/workshop - quiet scrape.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/handsaw-knife-scrape-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/metal-fork-scrape-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/metal-fork-scrape-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/metal-knife-scrape-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/metal-knife-scrape-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/metal-knife-scrape-03.wav"
+ ],
+ "l_wood": [
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/chimes-wood-rattle.wav"
+ ],
+ "l_spin": [
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Misc/Fidget_Spinner2.wav"
+ ],
+ "l_boil": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/boilingwater01.wav"
+ ],
+ "l_motor": [
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/electriccanopener01.wav"
+ ],
+ "l_leather": [
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/quiver-leather-squeeze-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/quiver-leather-squeeze-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-sound-effects-tinysized-sfx/tinysized/sfx-cc0/sheath-squeeze-01.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-06.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-07.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-08.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-09.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-10.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-11.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-12.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-13.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-14.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/quiver-leather-squeeze-15.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-02.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-03.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-04.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-05.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-06.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-07.wav",
+  "oga/opengameart-sound-effect-11/fantasy-weapons-and-apparel-sfx-library/weapons-apparel/sfx/sheath-squeeze-08.wav"
+ ],
+ "l_snow": [
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_01.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_02.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_03.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_04.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_05.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_06.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_07.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_08.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_09.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_10.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_11.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_12.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_13.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_14.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_15.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_16.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_17.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_18.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_01.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_02.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_03.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_05.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_06.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_07.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_08.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_09.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_10.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_11.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_12.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_13.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_14.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_15.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_16.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_17.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_18.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_19.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_20.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_21.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_22.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_23.flac",
+  "oga/opengameart-sound-effect-12/42-snow-and-gravel-footsteps/corsica_s-walking_in_snow/Corsica_S-Walking_in_Snow/Corsica_S-Walking_on_snow_covered_gravel_and_ice_24.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-02.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-03.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-04.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-06.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-08.flac",
+  "oga/opengameart-sound-effect-12/9-wet-snow-steps/qubodup-wet_snow_steps/qubodup-wet_snow_steps/snow_step_wet-09.flac"
+ ],
+ "l_velcro": [
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Velcro/Velcro_01.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Velcro/Velcro_02.wav",
+  "oga/opengameart-sound-effect-10/202-more-sound-effects/MoreSounds/Velcro/Velcro_03.wav"
+ ],
+ "l_gong": [
+  "oga/opengameart-sound-effect-10/100-cc0-sfx/100-CC0-SFX_0/gong_01.ogg",
+  "oga/opengameart-sound-effect-10/100-cc0-sfx/100-CC0-SFX_0/gong_02.ogg"
+ ],
+ "b_rain": [
+  "esc/rain-1.wav",
+  "esc/rain-2.wav",
+  "esc/rain-3.wav",
+  "esc/rain-4.wav",
+  "esc/rain-5.wav",
+  "esc/rain-6.wav",
+  "esc/rain-7.wav",
+  "esc/rain-8.wav",
+  "oga/opengameart-sound-effect-8/rain-on-window-loop/rain_on_window_loop.wav",
+  "oga/opengameart-sound-effect/amb-rain-loop-2/amb_rain2.flac",
+  "oga/opengameart-sound-effect/amb-rain-loop-2/amb_rain2_0.mp3"
+ ],
+ "b_fire": [
+  "esc/crackling_fire-1.wav",
+  "esc/crackling_fire-2.wav",
+  "esc/crackling_fire-3.wav",
+  "esc/crackling_fire-4.wav",
+  "esc/crackling_fire-5.wav",
+  "esc/crackling_fire-6.wav",
+  "esc/crackling_fire-7.wav",
+  "esc/crackling_fire-8.wav",
+  "ken/opengameart/campfire-1.mp3",
+  "oga/opengameart-sound-effect-11/fire-crackling/fire-1.wav",
+  "oga/opengameart-sound-effect-11/fire-crackling/fire-1_0.ogg"
+ ],
+ "b_sea": [
+  "esc/sea_waves-1.wav",
+  "esc/sea_waves-2.wav",
+  "esc/sea_waves-3.wav",
+  "esc/sea_waves-4.wav",
+  "esc/sea_waves-5.wav",
+  "esc/sea_waves-6.wav",
+  "esc/sea_waves-7.wav",
+  "oga/opengameart-sound-effect-11/beach-ocean-waves/wave_01_cc0-18363__jasinski__alkaibeach.flac",
+  "oga/opengameart-sound-effect-11/beach-ocean-waves/wave_02_cc0-18363__jasinski__alkaibeach.flac",
+  "oga/opengameart-sound-effect-11/beach-ocean-waves/wave_03_cc0-18363__jasinski__alkaibeach.flac",
+  "oga/opengameart-sound-effect-11/beach-ocean-waves/wave_04_cc0-18363__jasinski__alkaibeach.flac"
+ ],
+ "b_night": [
+  "esc/crickets-1.wav",
+  "esc/crickets-2.wav",
+  "esc/crickets-3.wav",
+  "esc/crickets-4.wav",
+  "esc/crickets-5.wav",
+  "esc/crickets-6.wav",
+  "esc/crickets-7.wav",
+  "esc/crickets-8.wav"
+ ],
+ "b_stream": [
+  "oga/opengameart-sound-effect-10/40-cc0-water-splash-slime-sfx/water-splash-slime-sfx/loop_water_01.ogg",
+  "oga/opengameart-sound-effect-10/40-cc0-water-splash-slime-sfx/water-splash-slime-sfx/loop_water_02.ogg",
+  "oga/opengameart-sound-effect-10/40-cc0-water-splash-slime-sfx/water-splash-slime-sfx/loop_water_03.ogg",
+  "oga/opengameart-sound-effect-2/general-household-sound-effects/kitchensink04.wav"
+ ]
+}

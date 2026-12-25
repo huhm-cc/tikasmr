@@ -58,7 +58,7 @@ p=modelViewMatrix*p; z=-p.z; gl_Position=projectionMatrix*p; }`, fragmentShader:
     if (this.token !== token) { g.scene.traverse(o => o.geometry?.dispose()); return }
     this.fit(it)
     this.az = this.taz = it.az || 0; this.el = this.tel = it.el ?? 16; this.zoom = 1.06; this.tz = 1; this.frame()
-    const t = this.toy = makeToy(it, g.scene); t.gloss(this.env2); t.voice.felt = n => { if (/crack|crunch|click|poke|note/.test(n) && [...this.ptr.keys()].some(k => typeof k === 'number')) this.on.buzz?.(n) }; t.onShed = () => this.on.shed?.(); this.scene.add(t.group); this.floor.material.uniforms.k.value = (this.dark ? .75 : .42) * (it.set === 'glass' ? .4 : 1); this.kick(); if (audio.ctx) setTimeout(() => t.voice.warm(['poke', 'press', 'crack', 'click']), 60); this.on.ready?.(it)
+    const t = this.toy = makeToy(it, g.scene); t.gloss(this.env2); t.voice.felt = n => { if (/crack|crunch|click|poke|note/.test(n) && [...this.ptr.keys()].some(k => typeof k === 'number')) this.on.buzz?.(n) }; t.onShed = () => this.on.shed?.(); this.scene.add(t.group); this.floor.material.uniforms.k.value = (this.dark ? .75 : .42) * (it.set === 'glass' ? .4 : 1); this.kick(); this.on.ready?.(it)
   }
   clear() { if (this.toy) { this.scene.remove(this.toy.group); this.toy.dispose(); this.toy = null } this.ptr.clear(); this.kick() }
   kick() { this.idle = 0; if (!this.raf) { this.last = performance.now(); this.raf = requestAnimationFrame(t => this.tick(t)) } }

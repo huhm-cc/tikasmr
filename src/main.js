@@ -95,7 +95,7 @@ async function play(id) {
 function closePops() { for (const p of document.querySelectorAll('.pop')) p.hidden = true; for (const b of document.querySelectorAll('[data-pop]')) b.setAttribute('aria-expanded', 'false') }
 for (const b of document.querySelectorAll('[data-pop]')) { b.setAttribute('aria-expanded', 'false'); b.onclick = () => { const p = document.getElementById(b.dataset.pop), o = p.hidden; closePops(); audio.unlock(); if (o) { p.hidden = false; b.setAttribute('aria-expanded', 'true') } } }
 const press = (root, f) => [...root.children].forEach(b => b.setAttribute('aria-pressed', f(b)))
-const BEDS = [['', '無'], ['rain', '雨聲'], ['fire', '柴火'], ['sea', '海浪'], ['night', '夜晚'], ['brown', '低噪']]
+const BEDS = [['', '無'], ['rain', '雨聲'], ['fire', '柴火'], ['sea', '海浪'], ['night', '夜晚'], ['stream', '流水']]
 $('#beds').append(...BEDS.map(([k, n]) => { const b = el('button', { textContent: n, onclick: () => { bed = k; setBed(k, +$('#bedvol').value); syncBed() } }); b.dataset.v = k; return b }))
 function syncBed() { press($('#beds'), b => b.dataset.v === bed); const t = $('[data-pop="p-bed"]'); t.classList.toggle('lit', !!bed) } syncBed()
 const fill = r => r.style.setProperty('--p', (r.value - r.min) / (r.max - r.min) * 100 + '%')
