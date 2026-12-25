@@ -7,7 +7,7 @@ export const audio = {
   volume: .85, get ready() { return !!ctx && ctx.state === 'running' }, get ctx() { return ctx }, analyser: null, last: 0,
   unlock() {
     if (!ctx) {
-      ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'interactive' })
+      ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'interactive' }); try { navigator.audioSession.type = 'playback' } catch { /* only Safari has it: play even when the ring switch is off */ }
       master = ctx.createGain(); master.gain.value = this.volume; fade = ctx.createGain()
       const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -16; comp.ratio.value = 3; comp.attack.value = .004; comp.release.value = .18
       const shelf = ctx.createBiquadFilter(); shelf.type = 'highshelf'; shelf.frequency.value = 7500; shelf.gain.value = -3
@@ -47,7 +47,7 @@ export class Voice {
     if (!ctx || ctx.state !== 'running') return
     let spec = this.v[name]; if (!spec) return; let key = name
     if (typeof spec === 'function') { key = '#' + semi; spec = spec(semi || 0) }
-    const s = ctx.createBufferSource(); s.buffer = this.buf(key, spec); s.playbackRate.value = rate * (semi === null ? 1 + (Math.random() - .5) * .07 : 1)
+    this.felt?.(name); const s = ctx.createBufferSource(); s.buffer = this.buf(key, spec); s.playbackRate.value = rate * (semi === null ? 1 + (Math.random() - .5) * .07 : 1)
     const a = ctx.createGain(); a.gain.value = g; const p = ctx.createStereoPanner(); p.pan.value = Math.max(-1, Math.min(1, pan * this.stereo * 1.4))
     s.connect(a); a.connect(p); p.connect(dry); s.start(); audio.last = performance.now(); return s
   }

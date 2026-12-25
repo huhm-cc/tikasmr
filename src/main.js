@@ -32,8 +32,8 @@ function select(id, push = true) {
   $('#fav').setAttribute('aria-pressed', favs.has(it.id)); $('#fav').setAttribute('aria-label', favs.has(it.id) ? '取消收藏' : '收藏')
   const rs = $('#reset'); rs.classList.remove('call'); rs.lastElementChild.textContent = it.set === 'crispy' ? '重新裹上' : '復原'
   ghost.hidden = false; ghost.style.opacity = 1; ghost.src = thumb(it); fitGhost(); stage.load(it, VER)
-  if (tab !== 'fav' && tab !== it.set) setTab(it.set); mark(); if (push) history.pushState(0, '', '/' + it.id); store.set('last', it.id)
-  const l = list(tab), n = l[(l.indexOf(it) + 1) % l.length]; if (n && n !== it) requestIdleCallback?.(() => fetch(`/m/${n.id}.glb?v=${VER}`, { priority: 'low' }).catch(() => {}))
+  if (tab !== 'fav' && tab !== it.set) setTab(it.set); mark(); if (push) history[push === 'swap' ? 'replaceState' : 'pushState'](0, '', '/' + it.id); store.set('last', it.id)
+  const l = list(tab), n = l[(l.indexOf(it) + 1) % l.length]; if (n && n !== it) (window.requestIdleCallback || (f => setTimeout(f, 900)))(() => fetch(`/m/${n.id}.glb?v=${VER}`, { priority: 'low' }).catch(() => {}))
 }
 const list = t => t === 'fav' ? items.filter(i => favs.has(i.id)) : items.filter(i => i.set === t)
 function step(d) { let l = list(tab); if (!l.length) l = items; const i = l.indexOf(cur); select(l[(i + d + l.length) % l.length].id) }
@@ -82,7 +82,7 @@ async function play(id) {
   const R = 'auto'
   while (auto && id === run) {
     await wait(rand(260, 1300)); if (id !== run) return; if (Date.now() < hold || document.hidden || !stage.toy || lib.open) { await wait(500); continue }
-    if (Date.now() > swapAt) { swapAt = Date.now() + rand(70000, 110000); const l = list(tab).length ? list(tab) : items; select(l[Math.random() * l.length | 0].id); await wait(1800); continue }
+    if (Date.now() > swapAt) { swapAt = Date.now() + rand(70000, 110000); const l = list(tab).length ? list(tab) : items; select(l[Math.random() * l.length | 0].id, 'swap'); await wait(1800); continue }
     const s = stage.spot(); if (!s) { await wait(400); if (stage.toy?.left === 0 || cur.kind === 'pop') $('#reset').click(); continue }
     let [x, y] = s; if (!stage.touch(R, x, y)) continue; const mv = () => finger.style.transform = `translate(${x}px,${y}px)`; mv(); finger.hidden = false; finger.style.opacity = ''
     const k = cur.kind, S = stage.box.s, tw = cur.set === 'frost' || cur.set === 'glass', rub = tw || /brush|comb|scrape|shake|bowl|spin/.test(k), dur = k === 'press' || k === 'pop' ? rand(70, 240) : rub ? rand(1400, 3400) : rand(500, 1900), a0 = rand(0, 6.28), amp = S * (tw ? .3 : k === 'shake' ? .12 : k === 'bowl' ? .24 : rub ? .16 : rand(0, .05)), hz = k === 'shake' ? 1.7 : k === 'bowl' ? .55 : tw ? .26 : rub ? rand(.5, .95) : .35, x0 = x, y0 = y, t0 = performance.now(), lin = rub && k !== 'bowl' && !tw
@@ -101,14 +101,13 @@ function syncBed() { press($('#beds'), b => b.dataset.v === bed); const t = $('[
 const fill = r => r.style.setProperty('--p', (r.value - r.min) / (r.max - r.min) * 100 + '%')
 $('#bedvol').oninput = e => { fill(e.target); bedVolume(+e.target.value) }; fill($('#bedvol'))
 const vol = $('#vol'); vol.value = store.get('vol', .85); audio.setVolume(+vol.value); fill(vol); vol.oninput = () => { fill(vol); audio.setVolume(+vol.value); store.set('vol', +vol.value) }
-$('#times').append(...[0, 15, 30, 45, 60, 90].map(m => { const b = el('button', { textContent: m ? m + ' 分' : '關閉', onclick: () => { sleepAt = m ? Date.now() + m * 60000 : 0; syncTimer(); audio.fadeIn() } }); b.dataset.v = m; return b }))
-let picked = 0; $('#times').addEventListener('click', e => { if (e.target.dataset.v) { picked = +e.target.dataset.v; syncTimer() } })
+$('#times').append(...[0, 15, 30, 45, 60, 90].map(m => { const b = el('button', { textContent: m ? m + ' 分' : '關閉', onclick: () => { sleepAt = m ? Date.now() + m * 60000 : 0; fading = false; syncTimer(); audio.fadeIn() } }); b.dataset.v = m; return b }))
+let picked = 0, fading = false; $('#times').addEventListener('click', e => { if (e.target.dataset.v) { picked = +e.target.dataset.v; syncTimer() } })
 function syncTimer() { press($('#times'), b => +b.dataset.v === picked); const t = $('[data-pop="p-timer"]'), left = sleepAt - Date.now(); t.classList.toggle('lit', !!sleepAt); t.classList.toggle('on', !!sleepAt); $('#timer-label').textContent = sleepAt ? `${Math.max(1, Math.ceil(left / 60000))} 分後` : '睡眠定時' } syncTimer()
-let fading = false
 setInterval(() => { if (!sleepAt) { fading = false; return } const left = sleepAt - Date.now(); syncTimer(); if (left < 40000 && !fading) { fading = true; audio.fadeOut(Math.max(1, left / 1000)) } if (left <= 0) { sleepAt = 0; picked = 0; fading = false; syncTimer(); setAuto(false); closePops(); lib.open && lib.close(); if (bed) { bed = ''; setBed(''); syncBed() } $('#night').hidden = false } }, 1000)
 $('#night').onclick = () => { $('#night').hidden = true; audio.fadeIn() }
 const hapt = $('#hapt'); if (!navigator.vibrate || !matchMedia('(pointer: coarse)').matches) $('#hapt-row').hidden = true; hapt.checked = store.get('hapt', true); hapt.onchange = () => store.set('hapt', hapt.checked)
-{ let last = 0; const P = 14; stage.on.buzz = () => { const n = performance.now(); if (hapt.checked && navigator.vibrate && n - last > 60) { last = n; navigator.vibrate(P) } } }
+{ let last = 0; stage.on.buzz = name => { const P = /crunch|crack|click/.test(name) ? 14 : 7; const n = performance.now(); if (hapt.checked && navigator.vibrate && n - last > 60) { last = n; navigator.vibrate(P) } } }
 
 // ---- theme --------------------------------------------------------------------------------
 const mq = matchMedia('(prefers-color-scheme: dark)')
@@ -130,6 +129,7 @@ function drawWave(now) {
 addEventListener('keydown', e => {
   if (e.key === 'Escape') return closePops(); if (lib.open || e.metaKey || e.ctrlKey || e.altKey || /INPUT/.test(e.target.tagName) && e.target.type !== 'checkbox') return
   if (e.key === 'ArrowRight') return step(1); if (e.key === 'ArrowLeft') return step(-1); const b = stage.toy?.btn
+  if ((e.key === ' ' || e.key === 'Enter') && document.activeElement === stage.c && !e.repeat) { e.preventDefault(); audio.unlock(); const q = stage.spot(); if (q) { stage.touch('key', ...q); addEventListener('keyup', () => stage.release('key'), { once: true }) } return }
   if (b?.size && cur.mat === 'thock' && e.key.length === 1 && !e.repeat) { audio.unlock(); const L = [...b.values()], n = L[(e.key.toLowerCase().charCodeAt(0) * 7 + 3) % L.length]; if (e.key === ' ') e.preventDefault(); stage.toy.press(n); stage.kick(); setTimeout(() => { stage.toy?.letgo?.(n); stage.kick() }, 90) }
 })
 addEventListener('popstate', () => select(location.pathname.slice(1), false)); addEventListener('resize', layout); document.fonts?.ready.then(layout)
