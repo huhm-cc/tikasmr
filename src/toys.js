@@ -33,7 +33,7 @@ class Toy {
   feed(dt) { // integrate dents and hand them to the shader
     const wob = this.wobble, rise = this.rise; let live = false
     for (const t of this.tails) {
-      t.t += dt
+      t.t += dt; if (t.defer && t.t > .13) { t.held = t.defer = false; t.t = 0; if (!this.wobble) t.v = 0 }
       if (t.held) { const g = this.deep * (.42 + .58 * Math.min(1, t.t / .55)) * (t.force || 1); t.v += ((g - t.D) * 300 - t.v * 27) * dt; t.D += t.v * dt; t.S.lerp(t.G, 1 - Math.exp(-dt * 18)); live = true }
       else if (wob) { t.v += (-t.D * 420 - t.v * 7.5) * dt; t.D += t.v * dt; t.sv ||= V(); t.sv.addScaledVector(t.S, -420 * dt).multiplyScalar(Math.exp(-7.5 * dt)); t.S.addScaledVector(t.sv, dt) }
       else { const tau = rise * (.12 + .3 * Math.min(1, t.t / (rise * .5))); t.D *= Math.exp(-dt / tau); t.S.multiplyScalar(Math.exp(-dt / (tau * .7))) }
@@ -83,7 +83,7 @@ export class Squish extends Toy {
     t.G.copy(p).sub(t.start); const m = this.reach * 1.5; if (t.G.length() > m) { const over = t.G.length() - m; t.G.setLength(m); t.start.addScaledVector(t.G, over / m * .5); t.P.addScaledVector(t.G, over / m * .5) }
   }
   up(id) {
-    const t = this.presses.get(id); if (!t) return; this.presses.delete(id); t.held = false; t.v = this.wobble ? t.v : 0; const dur = t.t; t.t = 0
+    const t = this.presses.get(id); if (!t) return; this.presses.delete(id); const dur = t.t; if (dur < .13 && !this.keep) t.defer = true; else { t.held = false; t.v = this.wobble ? t.v : 0; t.t = 0 }
     this.voice.hit('release', { pan: this.pan(t.P), g: Math.min(1, .35 + dur * .9) }); if (this.keep) this.bake(t)
   }
   update(dt) {
@@ -123,15 +123,17 @@ export class Crispy extends Toy {
   down(id, hit, r) {
     const t = this.dent(hit, r, id); t.fresh = 1; let bare = true
     for (const h of this.ch) if (h.s < 2 && h.c.distanceTo(hit.p) < this.reach * .8) { bare = false; break }
-    this.voice.hit(bare ? 'softpoke' : 'poke', { pan: this.pan(hit.p) }); t.bare = bare
+    this.voice.hit(bare ? 'softpoke' : 'poke', { pan: this.pan(hit.p), g: bare ? 1 : .6 }); t.bare = bare
+    if (!bare) for (const h of this.ch) { const d = h.c.distanceTo(hit.p) / (this.reach * .95); h.st += Math.exp(-d * d) * rnd(.13, .26) } // even a quick tap starts a crack
   }
   move(id, p, dt) { const t = this.presses.get(id); if (!t) return; const d = tmp.copy(p).sub(t.last); t.speed = Math.max(t.speed, d.length() / Math.max(dt, .008)); t.last.copy(p); t.G.copy(p).sub(t.start); const m = this.reach * .55; if (t.G.length() > m) { const o = t.G.length() - m; t.G.setLength(m); t.start.addScaledVector(t.G, o / m); t.P.addScaledVector(t.G, o / m); t.slid = true } }
   slide(id, hit) { const t = this.presses.get(id); if (t && hit) t.P.lerp(hit.p, .5) }
-  up(id) { const t = this.presses.get(id); if (!t) return; this.presses.delete(id); t.held = false; t.t = 0; if (t.bare) this.voice.hit('release', { pan: this.pan(t.P), g: .8 }) }
+  up(id) { const t = this.presses.get(id); if (!t) return; this.presses.delete(id); if (t.t < .13) t.defer = true; else { t.held = false; t.t = 0 } if (t.bare) this.voice.hit('release', { pan: this.pan(t.P), g: .8 }) }
   update(dt, now) {
     if (this.coat) return this.recoat(dt)
     let broke = 0, crunch = 0, bx = 0, sp = 0, pan = 0, live = this.feed(dt)
-    for (const t of this.presses.values()) {
+    for (const t of this.tails) {
+      if (!t.held) continue
       sp = Math.max(sp, t.speed); pan = this.pan(t.last); t.speed *= Math.exp(-dt * 10); if (t.bare && t.t < .16 && t.t + dt >= .16) this.voice.hit('press', { pan, g: .85 })
       const R = this.reach * 1.02
       for (const h of this.ch) {

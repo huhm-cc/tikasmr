@@ -46,7 +46,7 @@ p=modelViewMatrix*p; z=-p.z; gl_Position=projectionMatrix*p; }`, fragmentShader:
   get box() { const h = Math.max(120, this.h - this.top - this.bottom); return { s: Math.min(this.w, h), h, y: this.top + h / 2 } }
   frame() {
     const { h, y } = this.box, t = Math.tan(FOV * rad / 2), [x, Y, z] = this.sz || [2, 2, 2], e = (this.home || 16) * rad, wide = Math.max(x, z * .8), tall = Y * Math.cos(e) + Math.max(z, x * .5) * Math.sin(Math.abs(e))
-    this.dist = Math.max(tall / 2 / (t * h / this.h * .92), wide / 2 / (t * this.w / this.h * .86)) + z * .32
+    this.dist = Math.max(tall / 2 / (t * h / this.h * .92), wide / 2 / (t * this.w / this.h * .86)) + z * .5
     this.cam.setViewOffset(this.w, this.h, 0, this.h / 2 - y, this.w, this.h); this.cam.updateProjectionMatrix()
   }
   fit(it) { const b = it.box, sz = this.sz = [b[1][0] - b[0][0], b[1][2] - b[0][2], b[1][1] - b[0][1]]; this.mid = V(0, sz[1] / 2, 0); this.home = it.el ?? 16; this.frame() }

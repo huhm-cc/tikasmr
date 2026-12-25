@@ -40,6 +40,8 @@ function step(d) { let l = list(tab); if (!l.length) l = items; const i = l.inde
 function fitGhost() { const b = stage.box, s = cur ? stage.ghost(cur) : b.s; Object.assign(ghost.style, { width: s + 'px', height: s + 'px', left: (stage.w - s) / 2 + 'px', top: b.y - s / 2 + 'px' }) }
 function layout() { const d = $('#dock').getBoundingClientRect(), t = $('#top').getBoundingClientRect(); stage.insets(t.bottom - 4, innerHeight - d.top - (innerWidth > 760 ? 56 : 4)); fitGhost() }
 
+$('#all').lastElementChild.textContent = `全部 ${items.length} 種`
+
 // ---- shelf ----------------------------------------------------------------------
 function tabs(root, get, set) { root.replaceChildren(...[...SETS, ['fav', '收藏']].map(([k, n]) => el('button', { textContent: n, role: 'tab', onclick: () => set(k) }))); root.sync = () => [...root.children].forEach((b, i) => b.setAttribute('aria-selected', (SETS[i]?.[0] || 'fav') === get())) }
 function setTab(t) { tab = t; $('#tabs').sync(); $('#tabs').querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); strip() }
