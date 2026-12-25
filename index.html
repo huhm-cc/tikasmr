@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TikASMR 捏捏與助眠小物</title>
+<meta name="description" content="500 種可以在瀏覽器裡捏、壓碎、扭轉、輕敲的助眠小物。捏捏、脆皮捏捏、磨砂與玻璃 Tangle，每一件都有自己的聲音，免費。">
+<meta name="theme-color" content="#f2f2f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://tikasmr.huhm.cc/">
+<link rel="icon" href="/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TikASMR 捏捏與助眠小物">
+<meta property="og:description" content="500 種可以捏、壓碎、扭轉、輕敲的助眠小物，每一件都有自己的聲音，免費。">
+<meta property="og:image" content="https://tikasmr.huhm.cc/og.jpg">
+<meta property="og:url" content="https://tikasmr.huhm.cc/">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('tik.theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a.6.6 0 0 0 .92.5l11.2-7.2a.6.6 0 0 0 0-1L7.92 4.3a.6.6 0 0 0-.92.5Z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.500c0 2.3 1.5 4.05 3 5.500l7 7Z"/></symbol>
+<symbol id="i-bed" viewBox="0 0 24 24"><path d="M4 14.900A7 7 0 1 1 15.7 8h1.800a4.5 4.5 0 0 1 2.5 8.2"/><path d="M16 14v6M8 14v6M12 16v6"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+<symbol id="i-set" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></symbol>
+</defs></svg>
+
+<main id="app">
+  <canvas id="stage" aria-label="3D 物件，按住可以互動"></canvas>
+  <img id="ghost" alt="" hidden>
+  <span id="finger" hidden></span>
+
+  <header id="top">
+    <a class="brand" href="/">TikASMR</a>
+    <nav>
+      <button class="tool" data-pop="p-bed"><svg><use href="#i-bed"/></svg><span>背景音</span></button>
+      <button class="tool" data-pop="p-timer"><svg><use href="#i-moon"/></svg><span id="timer-label">睡眠定時</span></button>
+      <button class="tool" data-pop="p-set"><svg><use href="#i-set"/></svg><span>設定</span></button>
+    </nav>
+  </header>
+
+  <section id="dock">
+    <div class="now">
+      <div class="title">
+        <h1 id="name"></h1>
+        <button class="ic" id="fav" aria-label="收藏" aria-pressed="false"><svg><use href="#i-heart"/></svg></button>
+      </div>
+      <p id="hint"></p>
+      <div class="ctl">
+        <button class="ic" id="prev" aria-label="上一個"><svg><use href="#i-prev"/></svg></button>
+        <button class="main" id="auto" aria-pressed="false"><svg><use href="#i-play"/></svg><span>自動播放</span></button>
+        <button class="sub" id="reset"><svg><use href="#i-reset"/></svg><span>復原</span></button>
+        <button class="ic" id="next" aria-label="下一個"><svg><use href="#i-next"/></svg></button>
+      </div>
+    </div>
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <div class="shelf">
+      <div class="bar">
+        <div class="tabs" id="tabs" role="tablist" aria-label="分類"></div>
+        <button class="sub" id="all"><svg><use href="#i-grid"/></svg><span>全部 500 種</span></button>
+      </div>
+      <div id="strip"></div>
+    </div>
+  </section>
+</main>
+
+<div class="pop" id="p-bed" hidden>
+  <h2>背景音</h2>
+  <div class="opts" id="beds"></div>
+  <label class="slide"><span>背景音量</span><input type="range" id="bedvol" min="0" max="1" step=".01" value=".45"></label>
+</div>
+<div class="pop" id="p-timer" hidden>
+  <h2>睡眠定時</h2>
+  <p>時間到會慢慢淡出聲音並關暗畫面</p>
+  <div class="opts" id="times"></div>
+</div>
+<div class="pop" id="p-set" hidden>
+  <h2>設定</h2>
+  <label class="slide"><span>音量</span><input type="range" id="vol" min="0" max="1" step=".01" value=".85"></label>
+  <div class="row"><span>外觀</span><div class="seg" id="theme"><button data-v="">自動</button><button data-v="light">淺色</button><button data-v="dark">深色</button></div></div>
+  <label class="row" id="hapt-row"><span>觸覺回饋</span><input type="checkbox" class="sw" id="hapt" checked></label>
+  <div class="about">
+    <p>TikASMR 完全免費，沒有廣告，也不用登入。500 個模型都在 Blender 製作，聲音在你的裝置上即時合成。戴耳機聽最清楚。</p>
+    <p>Tangle 是 Tangle Creations 的商標，本站與該公司無關。</p>
+    <a href="https://github.com/huhm-cc/tikasmr" target="_blank" rel="noopener">在 GitHub 看原始碼</a>
+  </div>
+</div>
+
+<dialog id="lib" aria-label="全部物件">
+  <div class="lib-top">
+    <label class="find"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="搜尋" autocomplete="off"></label>
+    <button class="ic" id="lib-x" aria-label="關閉"><svg><use href="#i-x"/></svg></button>
+  </div>
+  <div class="tabs" id="lib-tabs" role="tablist" aria-label="分類"></div>
+  <div id="grid"></div>
+</dialog>
+
+<button id="night" hidden><span>晚安</span><small>點一下回來</small></button>
+<noscript>TikASMR 需要 JavaScript 才能互動。</noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
